@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+requests
+pytesseract
+spacy
+gspread
+google-auth
+python-dotenv
